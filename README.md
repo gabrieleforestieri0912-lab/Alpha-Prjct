@@ -1,7 +1,17 @@
 # ALPHA PRJCT
 
+**[▶ Apri il sito](https://gabrieleforestieri0912-lab.github.io/Alpha-Prjct/)**
+
 Sito statico (HTML, CSS e JavaScript, senza framework) del programma **ALPHA PRJCT**: allenamento,
 alimentazione, integrazione e mindset, con un'area riservata standard e una **Business Room**.
+
+| Accesso | Area standard | Business Room |
+| --- | --- | --- |
+| ![Pagina di accesso con il campo per il codice](docs/media/accesso.jpg) | ![Home dell'area standard](docs/media/home.jpg) | ![Home della Business Room](docs/media/business.jpg) |
+
+> **English.** ALPHA PRJCT is a static website (plain HTML, CSS and JavaScript) for a training,
+> nutrition and mindset programme, with a code-protected member area and a Business Room.
+> No build step: serve the folder with `npx serve .` and open `Homepage/access.html`.
 
 ## Contenuti
 
