@@ -48,3 +48,7 @@ node -e "console.log(require('crypto').createHash('sha256').update('NUOVO-CODICE
 **Limite:** il controllo avviene tutto nel browser, quindi protegge dalla navigazione casuale ma non
 da chi legge il codice sorgente. Il branch `claude/pensive-bohr-c6doz2` contiene una migrazione a
 Next.js che verifica i codici sul server.
+
+## Licenza
+
+Rilasciato sotto licenza **MIT**. Vedi [LICENSE](LICENSE).
